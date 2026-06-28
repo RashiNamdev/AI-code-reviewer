@@ -1,0 +1,6 @@
+{
+  "forceInclude": [],
+  "forceExclude": [
+    "BackEnd\\.env"
+  ]
+}
